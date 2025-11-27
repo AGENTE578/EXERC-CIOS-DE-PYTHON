@@ -1,0 +1,9 @@
+import pandas as pd
+df=pd.DataFrame({"nome": ["Anderson", "Malu","Mabel","Bruno","Cícero","PAT"],
+              "NÚMERO USP": [6801050,3948835,8764443,3840236,1203745,7776253],
+              "NOTAS": [9.2,6,7,2,5,6.5]})
+print("       Lista de chamadas: ")
+print("------------------------------")
+print(df)
+print()
+print(df.loc[0:2,"nome":"NOTAS"])
